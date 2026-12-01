@@ -6,7 +6,6 @@ A machine learning model that flags fraudulent mobile-money transactions, with a
 
 I built this project to connect my KYC/AML operations experience at Citi with data science. Fraud detection is a daily problem in banking: catching bad transactions without burying analysts in false alerts.
 
-![App screenshot](screenshots/app.png)
 
 ---
 
